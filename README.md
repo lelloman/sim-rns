@@ -4,7 +4,7 @@ A local Reticulum network simulator hosted in the Maruzzella GTK shell. Each pro
 
 ## Build and checks
 
-The workspace currently uses a sibling `../maruzzella` checkout (tested with 0.1.2), GTK 4.10 or newer, a current Rust toolchain, and Linux. Install QEMU (`qemu-system-x86_64`, `qemu-img`) for runtime use.
+The workspace uses Maruzzella 0.2.0 from crates.io, GTK 4.10 or newer, a current Rust toolchain, and Linux. Install QEMU (`qemu-system-x86_64`, `qemu-img`) for runtime use.
 
 ```sh
 cargo build --workspace --locked

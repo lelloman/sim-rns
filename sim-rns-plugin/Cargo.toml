@@ -9,6 +9,6 @@ path = "src/lib.rs"
 
 [dependencies]
 gtk = { package = "gtk4", version = "0.9", features = ["v4_10"] }
-maruzzella_sdk = { path = "../../maruzzella/maruzzella_sdk" }
+maruzzella_sdk = "0.2.0"
 serde_json = "1"
 sim-rns-core = { path = "../sim-rns-core" }
